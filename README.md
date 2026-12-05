@@ -27,8 +27,10 @@ I am an aspiring Red Team Operator focused on finding vulnerabilities, automatin
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bli1-95CHIB&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF00&text_color=FFFFFF&icon_color=00FF00" alt="Bliss's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bli1-95CHIB&theme=radical&hide_border=true&background=0D1117&ring=00FF00&fire=00FF00&currStreakNum=FFFFFF" alt="Bliss's Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bli1-95CHIB&theme=github_dark" alt="Bliss's GitHub Stats" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bli1-95CHIB&theme=github_dark" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Bli1-95CHIB&theme=github_dark" alt="Most Committed Languages" />
 </div>
 
 ---
