@@ -1,9 +1,15 @@
-# Hi there, I'm Bliss 👋 
+<div align="center">
+
+# Hi there, I'm Bliss 👋
 ### Offensive Security Enthusiast | Web & Network Penetration Testing
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Building+custom+Python+exploits.;Automating+Reconnaissance.;Breaking+Web+APIs.;Documenting+the+journey." alt="Typing SVG" /></a>
+
 ![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Building_Daily-brightgreen?style=for-the-badge)
+
+</div>
 
 I am an aspiring Red Team Operator focused on finding vulnerabilities, automating reconnaissance, and building custom offensive tools. I believe in understanding the logic behind the exploit, not just running the script.
 
@@ -11,24 +17,28 @@ I am an aspiring Red Team Operator focused on finding vulnerabilities, automatin
 
 ### 🚀 Featured Projects
 
-Here are some of the custom tools I have built from scratch:
-
-*   **[WebSweep](https://github.com/Bli1-95CHIB/websweep)**: A custom Python multithreaded network scanner designed to sweep a /24 subnet, identify open web ports, and extract HTTP server banners and HTML titles.
-*   **[Scythe-Engine](https://github.com/Bli1-95CHIB/Scythe-Engine)**: An advanced, GPU-accelerated password cracking orchestrator designed to be the ultimate companion to Cripper-X
+*   **[WebSweep](https://github.com/Bli1-95CHIB/websweep)**: A custom Python multithreaded network scanner designed to sweep a /24 subnet, identify open web ports, and extract HTTP server banners.
+*   **[Web Hacking Tutorial](https://github.com/Bli1-95CHIB/WebHackingTutorial)**: My public logbook. Contains custom exploit scripts (JWT forgery, BOLA automation), recon methodologies, and detailed write-ups.
+*   **[Web Hacker Arsenal](https://github.com/Bli1-95CHIB/web-hacker-arsenal)**: An automated Bash provisioning script to instantly set up a full terminal-based web pentesting environment with 29+ tools.
+*   **[Scythe-Engine](https://github.com/Bli1-95CHIB/Scythe-Engine)**: An advanced, GPU-accelerated password cracking orchestrator.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 📊 GitHub Stats
 
-**Languages:** Python, Bash
-**Offensive Tools:** Nmap, Burp Suite, Metasploit
-**Environments:** Linux (WSL/Ubuntu), Windows
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Bli1-95CHIB&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF00&text_color=FFFFFF&icon_color=00FF00" alt="Bliss's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bli1-95CHIB&theme=radical&hide_border=true&background=0D1117&ring=00FF00&fire=00FF00&currStreakNum=FFFFFF" alt="Bliss's Streak" />
+</div>
 
 ---
 
 ### 🧠 Currently Learning
-*   Web Application Hacking (OWASP Top 10, SQLi, XSS)
+*   Web Application Hacking (OWASP Top 10, API Exploitation, BOLA/IDOR)
 *   Active Directory Exploitation
-*   Cloud Pentesting (AWS/Azure)
+*   Advanced Python Scripting for Red Teaming
+
+### 🌐 Connect with Me
+*   **X (Twitter):** [@ChibuezeBliss](https://x.com/ChibuezeBliss)
 
 > *"All offensive techniques and tools demonstrated in my repositories were performed in isolated, authorized lab environments for educational purposes only."*
